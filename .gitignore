@@ -44,3 +44,5 @@ next-env.d.ts
 song.mp3
 
 .env*
+
+.claude/audio-*
